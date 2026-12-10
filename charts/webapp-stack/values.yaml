@@ -2,7 +2,7 @@ app:
   replicaCount: 2
   image:
     repository: webapp-api
-    tag: task3
+    tag: task5
   readinessPath: /ready
   title: hello in MLOPS MENA COMMUNITY
   environment: dev
