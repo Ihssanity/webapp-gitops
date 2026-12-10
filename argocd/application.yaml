@@ -6,7 +6,7 @@ metadata:
 spec:
   project: default
   source:
-    repoURL: https://github.com/YOUR_GITHUB_USERNAME/webapp-gitops.git
+    repoURL: https://github.com/Ihssanity/webapp-gitops.git
     targetRevision: main
     path: charts/webapp-stack
     helm:
