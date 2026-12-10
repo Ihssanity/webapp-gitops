@@ -1,0 +1,7 @@
+values.local.yaml
+identity/
+*.key
+*.csr
+*.crt
+*.secret.json
+mysql-secret-task5-backup.json
